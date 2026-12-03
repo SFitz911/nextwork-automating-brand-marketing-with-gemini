@@ -1,0 +1,37 @@
+{
+ "title": "Caption kit for a neighbourhood bike shop (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "instructions": "Brand notes for Spoke & Pine, a family bike repair shop: friendly, practical, a little dry humour, no exclamation marks, always mention the walk-in hours (Tue-Sat 9-6). When I give you a promotion, return three captions (Instagram, Facebook, a 140-character one) and a one-sentence image idea."
+  },
+  {
+   "heading": "First promotion"
+  },
+  {
+   "say": "Promotion: free brake check with any tune-up during April."
+  },
+  {
+   "heading": "Does it sound like us?"
+  },
+  {
+   "say": "Score each caption 1-5 against the brand notes and rewrite anything under 4."
+  },
+  {
+   "heading": "Fresh chat, same rules"
+  },
+  {
+   "new": "Second promotion"
+  },
+  {
+   "say": "Promotion: 15 percent off kids' helmets the week before school starts."
+  },
+  {
+   "heading": "A three-post run"
+  },
+  {
+   "say": "Turn the helmet offer into three linked posts for Monday, Wednesday and Friday that build on each other, ending with a last-chance reminder."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run."
+}
